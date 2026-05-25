@@ -31,7 +31,21 @@
             dataGridView1 = new DataGridView();
             groupBox1 = new GroupBox();
             groupBox2 = new GroupBox();
+            labelU1 = new Label();
+            labelAlternative = new Label();
+            label6 = new Label();
+            labelU2 = new Label();
+            labelU0 = new Label();
+            label3 = new Label();
+            label2 = new Label();
+            label1 = new Label();
             groupBox3 = new GroupBox();
+            groupBox16 = new GroupBox();
+            tBU32 = new TextBox();
+            groupBox15 = new GroupBox();
+            tBU33 = new TextBox();
+            groupBox14 = new GroupBox();
+            tBU31 = new TextBox();
             groupBox9 = new GroupBox();
             tBU23 = new TextBox();
             groupBox5 = new GroupBox();
@@ -53,9 +67,23 @@
             groupBox12 = new GroupBox();
             tBw1 = new TextBox();
             groupBox13 = new GroupBox();
+            groupBox21 = new GroupBox();
+            tBw7 = new TextBox();
+            groupBox18 = new GroupBox();
+            tBw6 = new TextBox();
+            groupBox19 = new GroupBox();
+            tBw5 = new TextBox();
+            groupBox20 = new GroupBox();
+            tBw4 = new TextBox();
+            groupBox17 = new GroupBox();
+            tBw3 = new TextBox();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             groupBox1.SuspendLayout();
+            groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
+            groupBox16.SuspendLayout();
+            groupBox15.SuspendLayout();
+            groupBox14.SuspendLayout();
             groupBox9.SuspendLayout();
             groupBox5.SuspendLayout();
             groupBox6.SuspendLayout();
@@ -66,6 +94,11 @@
             groupBox11.SuspendLayout();
             groupBox12.SuspendLayout();
             groupBox13.SuspendLayout();
+            groupBox21.SuspendLayout();
+            groupBox18.SuspendLayout();
+            groupBox19.SuspendLayout();
+            groupBox20.SuspendLayout();
+            groupBox17.SuspendLayout();
             SuspendLayout();
             // 
             // dataGridView1
@@ -88,6 +121,14 @@
             // 
             // groupBox2
             // 
+            groupBox2.Controls.Add(labelU1);
+            groupBox2.Controls.Add(labelAlternative);
+            groupBox2.Controls.Add(label6);
+            groupBox2.Controls.Add(labelU2);
+            groupBox2.Controls.Add(labelU0);
+            groupBox2.Controls.Add(label3);
+            groupBox2.Controls.Add(label2);
+            groupBox2.Controls.Add(label1);
             groupBox2.Location = new Point(20, 260);
             groupBox2.Name = "groupBox2";
             groupBox2.Size = new Size(289, 141);
@@ -95,8 +136,83 @@
             groupBox2.TabStop = false;
             groupBox2.Text = "Результаты";
             // 
+            // labelU1
+            // 
+            labelU1.AutoSize = true;
+            labelU1.Location = new Point(36, 41);
+            labelU1.Name = "labelU1";
+            labelU1.Size = new Size(21, 15);
+            labelU1.TabIndex = 7;
+            labelU1.Text = "U1";
+            // 
+            // labelAlternative
+            // 
+            labelAlternative.AutoSize = true;
+            labelAlternative.Location = new Point(3, 111);
+            labelAlternative.Name = "labelAlternative";
+            labelAlternative.Size = new Size(86, 15);
+            labelAlternative.TabIndex = 6;
+            labelAlternative.Text = "Альтернатива ";
+            // 
+            // label6
+            // 
+            label6.AutoSize = true;
+            label6.Location = new Point(0, 96);
+            label6.Name = "label6";
+            label6.Size = new Size(191, 15);
+            label6.TabIndex = 5;
+            label6.Text = "Лучшей альтернативой является:";
+            // 
+            // labelU2
+            // 
+            labelU2.AutoSize = true;
+            labelU2.Location = new Point(36, 63);
+            labelU2.Name = "labelU2";
+            labelU2.Size = new Size(21, 15);
+            labelU2.TabIndex = 4;
+            labelU2.Text = "U2";
+            // 
+            // labelU0
+            // 
+            labelU0.AutoSize = true;
+            labelU0.Location = new Point(36, 19);
+            labelU0.Name = "labelU0";
+            labelU0.Size = new Size(21, 15);
+            labelU0.TabIndex = 3;
+            labelU0.Text = "U0";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(3, 63);
+            label3.Name = "label3";
+            label3.Size = new Size(24, 15);
+            label3.TabIndex = 2;
+            label3.Text = "U2:";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Location = new Point(3, 41);
+            label2.Name = "label2";
+            label2.Size = new Size(24, 15);
+            label2.TabIndex = 1;
+            label2.Text = "U1:";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(3, 19);
+            label1.Name = "label1";
+            label1.Size = new Size(27, 15);
+            label1.TabIndex = 0;
+            label1.Text = "U0: ";
+            // 
             // groupBox3
             // 
+            groupBox3.Controls.Add(groupBox16);
+            groupBox3.Controls.Add(groupBox15);
+            groupBox3.Controls.Add(groupBox14);
             groupBox3.Controls.Add(groupBox9);
             groupBox3.Controls.Add(groupBox5);
             groupBox3.Controls.Add(groupBox6);
@@ -105,10 +221,61 @@
             groupBox3.Controls.Add(groupBox8);
             groupBox3.Location = new Point(340, 20);
             groupBox3.Name = "groupBox3";
-            groupBox3.Size = new Size(210, 234);
+            groupBox3.Size = new Size(309, 205);
             groupBox3.TabIndex = 0;
             groupBox3.TabStop = false;
             groupBox3.Text = "Задание функций полезности";
+            // 
+            // groupBox16
+            // 
+            groupBox16.Controls.Add(tBU32);
+            groupBox16.Location = new Point(206, 82);
+            groupBox16.Name = "groupBox16";
+            groupBox16.Size = new Size(93, 54);
+            groupBox16.TabIndex = 7;
+            groupBox16.TabStop = false;
+            groupBox16.Text = "U32";
+            // 
+            // tBU32
+            // 
+            tBU32.Location = new Point(6, 21);
+            tBU32.Name = "tBU32";
+            tBU32.Size = new Size(79, 23);
+            tBU32.TabIndex = 6;
+            // 
+            // groupBox15
+            // 
+            groupBox15.Controls.Add(tBU33);
+            groupBox15.Location = new Point(206, 142);
+            groupBox15.Name = "groupBox15";
+            groupBox15.Size = new Size(91, 51);
+            groupBox15.TabIndex = 2;
+            groupBox15.TabStop = false;
+            groupBox15.Text = "U33";
+            // 
+            // tBU33
+            // 
+            tBU33.Location = new Point(6, 21);
+            tBU33.Name = "tBU33";
+            tBU33.Size = new Size(79, 23);
+            tBU33.TabIndex = 6;
+            // 
+            // groupBox14
+            // 
+            groupBox14.Controls.Add(tBU31);
+            groupBox14.Location = new Point(206, 22);
+            groupBox14.Name = "groupBox14";
+            groupBox14.Size = new Size(91, 54);
+            groupBox14.TabIndex = 1;
+            groupBox14.TabStop = false;
+            groupBox14.Text = "U31";
+            // 
+            // tBU31
+            // 
+            tBU31.Location = new Point(6, 21);
+            tBU31.Name = "tBU31";
+            tBU31.Size = new Size(79, 23);
+            tBU31.TabIndex = 6;
             // 
             // groupBox9
             // 
@@ -207,9 +374,9 @@
             // 
             // tBU11
             // 
-            tBU11.Location = new Point(2, 22);
+            tBU11.Location = new Point(8, 22);
             tBU11.Name = "tBU11";
-            tBU11.Size = new Size(83, 23);
+            tBU11.Size = new Size(77, 23);
             tBU11.TabIndex = 2;
             // 
             // groupBox4
@@ -217,7 +384,7 @@
             groupBox4.Controls.Add(button_Exit);
             groupBox4.Controls.Add(button_Clear);
             groupBox4.Controls.Add(button_MAUT);
-            groupBox4.Location = new Point(574, 20);
+            groupBox4.Location = new Point(655, 20);
             groupBox4.Name = "groupBox4";
             groupBox4.Size = new Size(200, 234);
             groupBox4.TabIndex = 0;
@@ -259,7 +426,7 @@
             // groupBox11
             // 
             groupBox11.Controls.Add(tBw2);
-            groupBox11.Location = new Point(105, 19);
+            groupBox11.Location = new Point(99, 19);
             groupBox11.Name = "groupBox11";
             groupBox11.Size = new Size(95, 59);
             groupBox11.TabIndex = 0;
@@ -292,20 +459,110 @@
             // 
             // groupBox13
             // 
+            groupBox13.Controls.Add(groupBox21);
+            groupBox13.Controls.Add(groupBox18);
+            groupBox13.Controls.Add(groupBox19);
+            groupBox13.Controls.Add(groupBox20);
+            groupBox13.Controls.Add(groupBox17);
             groupBox13.Controls.Add(groupBox11);
             groupBox13.Controls.Add(groupBox12);
             groupBox13.Location = new Point(340, 260);
             groupBox13.Name = "groupBox13";
-            groupBox13.Size = new Size(210, 87);
+            groupBox13.Size = new Size(309, 211);
             groupBox13.TabIndex = 0;
             groupBox13.TabStop = false;
             groupBox13.Text = "Задание весов критериев";
+            // 
+            // groupBox21
+            // 
+            groupBox21.Controls.Add(tBw7);
+            groupBox21.Location = new Point(6, 146);
+            groupBox21.Name = "groupBox21";
+            groupBox21.Size = new Size(95, 59);
+            groupBox21.TabIndex = 14;
+            groupBox21.TabStop = false;
+            groupBox21.Text = "w7";
+            // 
+            // tBw7
+            // 
+            tBw7.Location = new Point(6, 22);
+            tBw7.Name = "tBw7";
+            tBw7.Size = new Size(83, 23);
+            tBw7.TabIndex = 9;
+            // 
+            // groupBox18
+            // 
+            groupBox18.Controls.Add(tBw6);
+            groupBox18.Location = new Point(194, 82);
+            groupBox18.Name = "groupBox18";
+            groupBox18.Size = new Size(95, 59);
+            groupBox18.TabIndex = 13;
+            groupBox18.TabStop = false;
+            groupBox18.Text = "w6";
+            // 
+            // tBw6
+            // 
+            tBw6.Location = new Point(6, 22);
+            tBw6.Name = "tBw6";
+            tBw6.Size = new Size(83, 23);
+            tBw6.TabIndex = 9;
+            // 
+            // groupBox19
+            // 
+            groupBox19.Controls.Add(tBw5);
+            groupBox19.Location = new Point(99, 82);
+            groupBox19.Name = "groupBox19";
+            groupBox19.Size = new Size(95, 59);
+            groupBox19.TabIndex = 11;
+            groupBox19.TabStop = false;
+            groupBox19.Text = "w5";
+            // 
+            // tBw5
+            // 
+            tBw5.Location = new Point(6, 22);
+            tBw5.Name = "tBw5";
+            tBw5.Size = new Size(83, 23);
+            tBw5.TabIndex = 9;
+            // 
+            // groupBox20
+            // 
+            groupBox20.Controls.Add(tBw4);
+            groupBox20.Location = new Point(6, 82);
+            groupBox20.Name = "groupBox20";
+            groupBox20.Size = new Size(95, 59);
+            groupBox20.TabIndex = 12;
+            groupBox20.TabStop = false;
+            groupBox20.Text = "w4";
+            // 
+            // tBw4
+            // 
+            tBw4.Location = new Point(4, 22);
+            tBw4.Name = "tBw4";
+            tBw4.Size = new Size(83, 23);
+            tBw4.TabIndex = 8;
+            // 
+            // groupBox17
+            // 
+            groupBox17.Controls.Add(tBw3);
+            groupBox17.Location = new Point(194, 19);
+            groupBox17.Name = "groupBox17";
+            groupBox17.Size = new Size(95, 59);
+            groupBox17.TabIndex = 10;
+            groupBox17.TabStop = false;
+            groupBox17.Text = "w3";
+            // 
+            // tBw3
+            // 
+            tBw3.Location = new Point(6, 22);
+            tBw3.Name = "tBw3";
+            tBw3.Size = new Size(83, 23);
+            tBw3.TabIndex = 9;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(786, 414);
+            ClientSize = new Size(868, 492);
             Controls.Add(groupBox13);
             Controls.Add(groupBox2);
             Controls.Add(groupBox4);
@@ -315,7 +572,15 @@
             Text = "Form1";
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
             groupBox1.ResumeLayout(false);
+            groupBox2.ResumeLayout(false);
+            groupBox2.PerformLayout();
             groupBox3.ResumeLayout(false);
+            groupBox16.ResumeLayout(false);
+            groupBox16.PerformLayout();
+            groupBox15.ResumeLayout(false);
+            groupBox15.PerformLayout();
+            groupBox14.ResumeLayout(false);
+            groupBox14.PerformLayout();
             groupBox9.ResumeLayout(false);
             groupBox9.PerformLayout();
             groupBox5.ResumeLayout(false);
@@ -335,6 +600,16 @@
             groupBox12.ResumeLayout(false);
             groupBox12.PerformLayout();
             groupBox13.ResumeLayout(false);
+            groupBox21.ResumeLayout(false);
+            groupBox21.PerformLayout();
+            groupBox18.ResumeLayout(false);
+            groupBox18.PerformLayout();
+            groupBox19.ResumeLayout(false);
+            groupBox19.PerformLayout();
+            groupBox20.ResumeLayout(false);
+            groupBox20.PerformLayout();
+            groupBox17.ResumeLayout(false);
+            groupBox17.PerformLayout();
             ResumeLayout(false);
         }
 
@@ -365,5 +640,29 @@
         private TextBox tBU11;
         private TextBox tBw2;
         private TextBox tBw1;
+        private Label labelU1;
+        private Label labelAlternative;
+        private Label label6;
+        private Label labelU2;
+        private Label labelU0;
+        private Label label3;
+        private Label label2;
+        private Label label1;
+        private GroupBox groupBox16;
+        private TextBox tBU32;
+        private GroupBox groupBox15;
+        private TextBox tBU33;
+        private GroupBox groupBox14;
+        private TextBox tBU31;
+        private GroupBox groupBox18;
+        private TextBox tBw6;
+        private GroupBox groupBox19;
+        private TextBox tBw5;
+        private GroupBox groupBox20;
+        private TextBox tBw4;
+        private GroupBox groupBox17;
+        private TextBox tBw3;
+        private GroupBox groupBox21;
+        private TextBox tBw7;
     }
 }
