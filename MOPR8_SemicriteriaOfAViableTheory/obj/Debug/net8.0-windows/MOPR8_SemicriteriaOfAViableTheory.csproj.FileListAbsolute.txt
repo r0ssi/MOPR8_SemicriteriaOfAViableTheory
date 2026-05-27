@@ -1,0 +1,17 @@
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\bin\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.exe
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\bin\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.deps.json
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\bin\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.runtimeconfig.json
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\bin\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.dll
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\bin\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.pdb
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.Form1.resources
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.csproj.GenerateResource.cache
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.AssemblyInfoInputs.cache
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.AssemblyInfo.cs
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.csproj.CoreCompileInputs.cache
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.sourcelink.json
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.dll
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\refint\MOPR8_SemicriteriaOfAViableTheory.dll
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.pdb
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\MOPR8_SemicriteriaOfAViableTheory.genruntimeconfig.cache
+C:\Users\bychkov\source\repos\MOPR8_SemicriteriaOfAViableTheory\MOPR8_SemicriteriaOfAViableTheory\obj\Debug\net8.0-windows\ref\MOPR8_SemicriteriaOfAViableTheory.dll
